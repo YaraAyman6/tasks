@@ -1,0 +1,67 @@
+Task 1
+let sentence = prompt("Enter a sentence:");
+
+let words = sentence.split(" ");
+console.log(words.length);
+
+let letters = sentence.replace(/ /g, "").length;
+console.log(letters);
+
+let freq = {};
+
+for (let word of words) {
+    if (freq[word]) {
+        freq[word]++;
+    } else {
+        freq[word] = 1;
+    }
+}
+
+let maxWord = "";
+let maxCount = 0;
+
+for (let word in freq) {
+    if (freq[word] > maxCount) {
+        maxCount = freq[word];
+        maxWord = word;
+    }
+}
+
+console.log(maxWord);
+
+................ 
+task 2
+let arr = [5, 3, 8, 3, 5, 1];
+
+let unique = [...new Set(arr)];
+
+unique.sort((a, b) => a - b);
+
+console.log(unique);
+
+let sum = 0;
+
+for (let num of unique) {
+    sum += num;
+}
+
+console.log(sum);
+
+.................... 
+task 3
+let arr = [
+    [1, 2, 3],
+    [4, 5],
+    [6]
+];
+
+let result = [];
+
+for (let i = 0; i < arr.length; i++) {
+    for (let j = 0; j < arr[i].length; j++) {
+        result.push(arr[i][j]);
+    }
+}
+
+console.log(result);
+.....
